@@ -7,9 +7,9 @@
 ### 🌐 [Ver Sitio Oficial en Producción (UNIAJC)](https://cygnus.uniajc.edu.co/red-de-mujeres-en-la-ciencia/) · [Demo Espejo (GitHub Pages)](https://luismiguelc01.github.io/red-mujeres-ciencia/)
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white)
 ![Bootstrap 5](https://img.shields.io/badge/Bootstrap_5-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
-![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-Desplegado-222222?style=for-the-badge&logo=githubpages&logoColor=white)
+![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-222222?style=for-the-badge&logo=github&logoColor=white)
 
 </div>
 
@@ -26,14 +26,14 @@ El portal combina **HTML5 semántico**, **Bootstrap 5** y una hoja de estilos pe
 ## 📸 Capturas de Pantalla
 
 ### Vista Web / Escritorio
-<div align="center">
-  <img src="docs/screenshots/web-inicio.png" width="85%" alt="Portada web de Red de Mujeres en la Ciencia" />
-</div>
+| Portada Principal (Web) | Voces que Inspiran — Reels (Web) |
+| :---: | :---: |
+| <img src="docs/screenshots/web-inicio.png" width="440" alt="Portada web de Red de Mujeres en la Ciencia" /> | <img src="docs/screenshots/web-vivencias.png" width="440" alt="Galería de videos Voces que Inspiran en escritorio" /> |
 
-### Secciones Multimedia y Experiencia Móvil
-| Voces que Inspiran y Aliados (Web) | Vista Móvil — Inicio | Vista Móvil — Reels y Universidades |
-| :---: | :---: | :---: |
-| <img src="docs/screenshots/web-vivencias.png" width="340" alt="Galería de videos y universidades aliadas" /> | <img src="docs/screenshots/movil-inicio.png" width="180" alt="Vista móvil de la portada" /> | <img src="docs/screenshots/movil-universidades.png" width="180" alt="Vista móvil de aliados institucionales" /> |
+### Experiencia Móvil (Diseño Responsivo)
+| Vista Móvil — Portada | Vista Móvil — Universidades Participantes |
+| :---: | :---: |
+| <img src="docs/screenshots/movil-inicio.png" width="260" alt="Vista móvil de la portada" /> | <img src="docs/screenshots/movil-universidades.png" width="260" alt="Vista móvil de universidades aliadas" /> |
 
 ---
 
